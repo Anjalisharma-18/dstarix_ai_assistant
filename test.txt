@@ -1,0 +1,2 @@
+DStarix AI Assistant is an AI project.
+This project uses Gemini, LangChain and Streamlit.
